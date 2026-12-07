@@ -131,8 +131,6 @@ crashlytics-build.properties
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
 
-# generic files to ignore
-.*
 
 # python temp paths
 __pycache__/
