@@ -1,0 +1,44 @@
+{
+  "rooms": [
+    {
+      "roomCode": "SALLE_DES_SUCRES",
+      "roomName": "Salle des Sucres",
+      "capacity": 0,
+      "roomType": "Salle de spectacle",
+      "roomPosition": { "x": 0.005906343, "y": 0, "z": 0.1409359 },
+      "roomSize": { "x": 1, "y": 1, "z": 1 }
+    },
+    {
+      "roomCode": "CONTENEUR_BLEU",
+      "roomName": "Conteneur bleu",
+      "capacity": 0,
+      "roomType": "Salle de classe",
+      "roomPosition": { "x": -1.085004, "y": 0, "z": 0.1821611 },
+      "roomSize": { "x": 1, "y": 1, "z": 1 }
+    },
+    {
+      "roomCode": "CONTENEUR_ROUGE",
+      "roomName": "Conteneur rouge",
+      "capacity": 0,
+      "roomType": "Bureau",
+      "roomPosition": { "x": 0, "y": 0, "z": 0 },
+      "roomSize": { "x": 1, "y": 1, "z": 1 }
+    },
+    {
+      "roomCode": "CONTENEUR_VERT",
+      "roomName": "Conteneur vert",
+      "capacity": 0,
+      "roomType": "Salle de classe",
+      "roomPosition": { "x": 0, "y": 0, "z": 0 },
+      "roomSize": { "x": 1, "y": 1, "z": 1 }
+    },
+    {
+      "roomCode": "CONTENEUR_JAUNE",
+      "roomName": "Conteneur jaune",
+      "capacity": 0,
+      "roomType": "Salle d'étude",
+      "roomPosition": { "x": -0.5461922, "y": 0, "z": 0.1682675 },
+      "roomSize": { "x": 1, "y": 1, "z": 1 }
+    }
+  ]
+}
