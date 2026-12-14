@@ -22,7 +22,7 @@ public class RoomInfoUI : MonoBehaviour
         }
     }
 
-    public void Show(RoomData roomData)
+    public void Show(RoomData roomData, RoomLiveData liveData)
     {
         if (roomData == null)
         {
@@ -38,11 +38,26 @@ public class RoomInfoUI : MonoBehaviour
             return;
         }
 
+        string occupancyText = liveData == null
+            ? "Indisponible"
+            : liveData.isOccupied ? "Occupée" : "Libre";
+
+        string currentEventText = liveData == null || string.IsNullOrWhiteSpace(liveData.currentEvent)
+            ? "Aucun"
+            : liveData.currentEvent;
+
+        string nextEventText = liveData == null || string.IsNullOrWhiteSpace(liveData.nextEvent)
+            ? "Aucun"
+            : liveData.nextEvent;
+
         roomInfoText.text =
             "Salle : " + roomData.roomName + "\n" +
             "Code : " + roomData.roomCode + "\n" +
             "Type : " + roomData.roomType + "\n" +
-            "Capacité : " + roomData.capacity;
+            "Capacité : " + roomData.capacity + "\n" +
+            "État : " + occupancyText + "\n" +
+            "Événement en cours : " + currentEventText + "\n" +
+            "Prochain événement : " + nextEventText;
 
         panel.SetActive(true);
     }

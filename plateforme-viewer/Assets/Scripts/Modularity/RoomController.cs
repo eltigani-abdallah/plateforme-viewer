@@ -66,6 +66,37 @@ public class RoomController : MonoBehaviour
             return;
         }
 
-        infoUI.Show(roomData);
+        RoomApiProvider apiProvider = FindFirstObjectByType<RoomApiProvider>();
+        RoomLiveDataProvider jsonProvider = FindFirstObjectByType<RoomLiveDataProvider>();
+
+        if (apiProvider == null)
+        {
+            // Sans composant API dans la scène, on utilise directement le JSON de secours.
+            ShowJsonFallback(infoUI, jsonProvider);
+            return;
+        }
+
+        // L'appel HTTP prend du temps : la suite s'exécute quand la réponse revient.
+        apiProvider.GetRoomData(roomData.roomCode, liveData =>
+        {
+            if (liveData == null && jsonProvider != null)
+            {
+                // L'API n'a pas répondu : on essaie les données fictives du JSON.
+                jsonProvider.TryGetRoomData(roomData.roomCode, out liveData);
+            }
+
+            infoUI.Show(roomData, liveData);
+        });
+    }
+
+    private void ShowJsonFallback(RoomInfoUI infoUI, RoomLiveDataProvider jsonProvider)
+    {
+        RoomLiveData liveData = null;
+        if (jsonProvider != null)
+        {
+            jsonProvider.TryGetRoomData(roomData.roomCode, out liveData);
+        }
+
+        infoUI.Show(roomData, liveData);
     }
 }
