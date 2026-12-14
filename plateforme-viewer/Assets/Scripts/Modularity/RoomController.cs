@@ -57,5 +57,15 @@ public class RoomController : MonoBehaviour
             " | Type : " + roomData.roomType +
             " | Capacité : " + roomData.capacity,
             this);
+
+        RoomInfoUI infoUI = FindFirstObjectByType<RoomInfoUI>();
+
+        if (infoUI == null)
+        {
+            Debug.LogWarning("Aucun RoomInfoUI n'est présent dans la scène.", this);
+            return;
+        }
+
+        infoUI.Show(roomData);
     }
 }
