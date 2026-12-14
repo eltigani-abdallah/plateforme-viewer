@@ -1,4 +1,4 @@
-# Plateforme Viewer
+﻿# Plateforme Viewer
 
 ![Unity](https://img.shields.io/badge/Unity-black?logo=unity&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white)
@@ -61,17 +61,11 @@ Le projet est **modulaire** : chaque partie peut être remplacée avec un minimu
 
 ## Installation
 
-> ⚠️ Section à adapter : la présentation ne détaille pas ces étapes.
-
-```bash
-# 1. Cloner le dépôt
+1. Cloner le dépôt
 git clone https://github.com/eltigani-abdallah/plateforme-viewer.git
-cd Projets de groupe\plateforme-viewer
-```
-
-1. Ouvrir le projet avec **Unity Hub** (version d'Unity : _à préciser_).
-2. Configurer l'URL de l'API des données (_à préciser_).
-3. Ouvrir la scène principale et lancer le mode **Play**.
+2. Ouvrir le projet avec **Unity Hub** (version d'Unity Editor : 6000.3).
+3. Configurer l'URL de l'API des données.
+4. Ouvrir la scène principale et lancer le mode **Play**.
 
 ## Difficultés rencontrées
 
