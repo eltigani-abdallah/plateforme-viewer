@@ -65,19 +65,13 @@ Le projet est **modulaire** : chaque partie peut être remplacée avec un minimu
 
 ```bash
 # 1. Cloner le dépôt
-git clone <URL_DU_DEPOT>
-cd <NOM_DU_DEPOT>
+git clone https://github.com/eltigani-abdallah/plateforme-viewer.git
+cd Projets de groupe\plateforme-viewer
 ```
 
 1. Ouvrir le projet avec **Unity Hub** (version d'Unity : _à préciser_).
 2. Configurer l'URL de l'API des données (_à préciser_).
 3. Ouvrir la scène principale et lancer le mode **Play**.
-
-## Démo
-
-<!-- Ajouter ici un GIF, une capture d'écran ou un lien vers une vidéo -->
-
-_Démo à venir._
 
 ## Difficultés rencontrées
 
@@ -89,14 +83,14 @@ _Démo à venir._
 | ------ | ---- |
 | **Aminata-Constance SANÉ** | Données + intégration |
 | **Eltigani ABDALLAH** | 3D + intégration |
-| **Laurent CASSAR** | _À compléter_ |
+| **Laurent CASSAR** | Readme |
 
 Le suivi du projet est assuré via **GitHub Projects**.
 
 ## Contact
 
-Projet réalisé à **La Plateforme_**
+Projet réalisé à **La Plateforme**
 
 - 📧 contact@laplateforme.io
-- 📍 8 rue d'Hozier, 13002 Marseille
+- 📍 155 Rue Peyssonnel, 13002 Marseille
 - 📞 04 84 89 43 69
