@@ -1,0 +1,39 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+  <Style src="Hud.uss" />
+  <ui:VisualElement name="root" class="root" picking-mode="Ignore">
+
+    <ui:VisualElement name="topbar" class="topbar">
+      <ui:Label name="building-label" class="topbar__title" text="Bâtiment" />
+      <ui:VisualElement class="topbar__right">
+        <ui:Label name="source-label" text="Source : -" />
+        <ui:Label name="timestamp-label" text="Maj : --:--:--" />
+        <ui:Button name="refresh-btn" text="Rafraîchir" />
+      </ui:VisualElement>
+    </ui:VisualElement>
+
+    <ui:VisualElement name="left-column" class="left-column" picking-mode="Ignore">
+      <ui:VisualElement name="rooms-panel" class="panel rooms-panel">
+        <ui:TextField name="search-field" label="" class="search" />
+        <ui:ScrollView name="rooms-list" />
+      </ui:VisualElement>
+      <ui:VisualElement name="legend" class="panel legend" />
+    </ui:VisualElement>
+
+    <ui:VisualElement name="details-panel" class="panel details hidden">
+      <ui:VisualElement class="details__header">
+        <ui:Label name="room-name" class="title" />
+        <ui:Button name="close-btn" text="X" class="close" />
+      </ui:VisualElement>
+      <ui:Label name="room-meta" class="meta" />
+      <ui:Label name="room-status" class="status" />
+      <ui:Label text="En cours" class="section" />
+      <ui:Label name="current-event" class="event" />
+      <ui:Label text="Ensuite" class="section" />
+      <ui:Label name="next-event" class="event" />
+      <ui:Label text="Planning du jour" class="section" />
+      <ui:ScrollView name="schedule" class="schedule" />
+    </ui:VisualElement>
+
+    <ui:Label name="error-label" class="error hidden" />
+  </ui:VisualElement>
+</ui:UXML>

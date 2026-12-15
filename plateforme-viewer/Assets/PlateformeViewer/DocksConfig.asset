@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70dfd256bb4878c4d913451248a02f9f, type: 3}
+  m_Name: DocksConfig
+  m_EditorClassIdentifier: Assembly-CSharp::PlateformeViewer.Config.BuildingConfig
+  buildingName: Docks des Suds
+  statusStyle: {fileID: 11400000, guid: ba5000528c4ed64478a126376ef22bad, type: 2}
+  rooms:
+  - code: BLEU_11
+    displayName: BLEU_11
+    sceneObjectName: BLEU_11
+  - code: BLEU_12
+    displayName: BLEU_12
+    sceneObjectName: BLEU_12
+  - code: BLEU_13
+    displayName: BLEU_13
+    sceneObjectName: BLEU_13
+  - code: BLEU_14
+    displayName: BLEU_14
+    sceneObjectName: BLEU_14
+  - code: BLEU_15
+    displayName: BLEU_15
+    sceneObjectName: BLEU_15
+  - code: ROUGE_16
+    displayName: ROUGE_16
+    sceneObjectName: ROUGE_16
+  - code: ROUGE_17
+    displayName: ROUGE_17
+    sceneObjectName: ROUGE_17
+  - code: ROUGE_18
+    displayName: ROUGE_18
+    sceneObjectName: ROUGE_18
+  - code: ROUGE_19
+    displayName: ROUGE_19
+    sceneObjectName: ROUGE_19
+  - code: ROUGE_20
+    displayName: ROUGE_20
+    sceneObjectName: ROUGE_20
+  - code: ROUGE_21
+    displayName: ROUGE_21
+    sceneObjectName: ROUGE_21
+  - code: ROUGE_22
+    displayName: ROUGE_22
+    sceneObjectName: ROUGE_22
+  - code: VERT_1
+    displayName: VERT_1
+    sceneObjectName: VERT_1
+  - code: VERT_2
+    displayName: VERT_2
+    sceneObjectName: VERT_2
+  - code: VERT_3
+    displayName: VERT_3
+    sceneObjectName: VERT_3
+  - code: VERT_4
+    displayName: VERT_4
+    sceneObjectName: VERT_4
+  - code: VERT_5
+    displayName: VERT_5
+    sceneObjectName: VERT_5
+  - code: VERT_6
+    displayName: VERT_6
+    sceneObjectName: VERT_6
+  - code: VERT_7
+    displayName: VERT_7
+    sceneObjectName: VERT_7
+  - code: VERT_8
+    displayName: VERT_8
+    sceneObjectName: VERT_8
+  - code: VERT_9
+    displayName: VERT_9
+    sceneObjectName: VERT_9
+  - code: VERT_10
+    displayName: VERT_10
+    sceneObjectName: VERT_10
+  useMock: 1
+  fallbackToMockOnError: 1
+  apis: []
+  requestTimeoutSeconds: 5
+  autoRefreshSeconds: 30

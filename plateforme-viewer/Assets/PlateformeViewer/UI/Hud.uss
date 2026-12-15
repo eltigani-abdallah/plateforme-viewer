@@ -1,0 +1,42 @@
+/* Style "blueprint" */
+.root { flex-grow: 1; color: rgb(220,235,255); font-size: 14px; }
+
+.topbar { flex-direction: row; justify-content: space-between; align-items: center;
+  padding: 8px 16px; background-color: rgba(8,24,64,0.88);
+  border-bottom-width: 1px; border-color: rgb(90,150,255); }
+.topbar__title { font-size: 20px; -unity-font-style: bold; }
+.topbar__right { flex-direction: row; align-items: center; }
+.topbar__right > Label { margin-right: 16px; }
+
+Button { background-color: rgb(30,80,170); color: white; border-color: rgb(90,150,255);
+  border-radius: 4px; padding: 4px 12px; }
+Button:hover { background-color: rgb(50,110,210); }
+
+.panel { background-color: rgba(8,24,64,0.88); border-width: 1px;
+  border-color: rgb(90,150,255); border-radius: 6px; padding: 10px; }
+
+.left-column { position: absolute; left: 12px; top: 64px; bottom: 12px; width: 260px; }
+.rooms-panel { flex-grow: 1; flex-shrink: 1; min-height: 0; }
+.legend { margin-top: 8px; }
+.legend__row { flex-direction: row; align-items: center; margin-bottom: 4px; }
+.legend__dot { width: 12px; height: 12px; border-radius: 6px; margin-right: 8px; }
+
+.room-item { flex-direction: row; align-items: center; padding: 4px 6px; border-radius: 4px; }
+.room-item:hover { background-color: rgba(90,150,255,0.25); }
+.room-item--selected { background-color: rgba(90,150,255,0.45); }
+.room-item__dot { width: 10px; height: 10px; border-radius: 5px; margin-right: 8px; }
+
+.details { position: absolute; right: 12px; top: 64px; width: 360px; max-height: 80%; }
+.details__header { flex-direction: row; justify-content: space-between; align-items: center; }
+.title { font-size: 22px; -unity-font-style: bold; white-space: normal; flex-shrink: 1; }
+.close { width: 28px; padding: 2px; }
+.meta { color: rgb(160,190,235); margin-bottom: 4px; }
+.status { -unity-font-style: bold; font-size: 16px; margin-bottom: 8px; }
+.section { margin-top: 8px; color: rgb(120,170,255); -unity-font-style: bold; }
+.event { white-space: normal; }
+.schedule { max-height: 160px; }
+
+.error { position: absolute; bottom: 16px; left: 50%; translate: -50% 0; max-width: 70%;
+  padding: 8px 12px; background-color: rgb(179,38,30); color: white; border-radius: 4px; white-space: normal; }
+
+.hidden { display: none; }
