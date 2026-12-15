@@ -15,9 +15,8 @@
 - [Démo](#démo)
 - [Difficultés rencontrées](#difficultés-rencontrées)
 - [L'équipe](#léquipe)
-- [Contact](#contact)
 
-## Composition de notre groupe :
+## Courte description de notre projet :
 
 Le séjour de l'école La Plateforme_ aux Docks de Sud a été une période marquante dans l'histoire de l'école. **Plateforme Viewer** propose de la documenter autrement : plutôt qu'un album photo, le projet permet de **se promener dans les espaces en 3D**, comme si l'instant était figé dans le temps.
 
@@ -69,9 +68,10 @@ git clone https://github.com/eltigani-abdallah/plateforme-viewer.git
 
 ## Difficultés rencontrées :
 
-- **Échelles incohérentes** : _détails et solution retenue à compléter_.
 
-## Courte description de notre projet :
+- **Échelles incohérentes** : Utilisation d'une modele à taille humain pour mesurer les echelles correctes.
+
+## Composition de notre groupe :
 
 | Membre | Rôle |
 | ------ | ---- |
@@ -80,6 +80,7 @@ git clone https://github.com/eltigani-abdallah/plateforme-viewer.git
 | **Laurent CASSAR** | Readme |
 
 Le suivi du projet est assuré via **GitHub Projects**.
+<<<<<<< HEAD
 
 ## Contact :
 
@@ -88,3 +89,5 @@ Projet réalisé à **La Plateforme**
 - 📧 contact@laplateforme.io
 - 📍 155 Rue Peyssonnel, 13002 Marseille
 - 📞 04 84 89 43 69
+=======
+>>>>>>> 3470e8366791a3de508ac0a479b3cdd0cbec5103
