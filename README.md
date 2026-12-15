@@ -5,7 +5,7 @@
 
 > Documenter le séjour de **La Plateforme_** aux Docks de Sud d'une façon futuriste : se balader dans les locaux en 3D, comme si le temps s'était figé.
 
-## Sommaire
+## Sommaire :
 
 - [À propos](#à-propos)
 - [Fonctionnalités](#fonctionnalités)
@@ -17,18 +17,18 @@
 - [L'équipe](#léquipe)
 - [Contact](#contact)
 
-## À propos
+## Composition de notre groupe :
 
 Le séjour de l'école La Plateforme_ aux Docks de Sud a été une période marquante dans l'histoire de l'école. **Plateforme Viewer** propose de la documenter autrement : plutôt qu'un album photo, le projet permet de **se promener dans les espaces en 3D**, comme si l'instant était figé dans le temps.
 
-## Fonctionnalités
+## Fonctionnalités :
 
 Plateforme Viewer permet de :
 
 - 🏢 **Traverser les espaces des Docks de Sud en 3D**
 - 📅 **Observer la vie étudiante** à travers les agendas des salles, en consultant tous les événements et cours planifiés dans la journée
 
-## Stack technique
+## Stack technique :
 
 | Technologie | Utilisation |
 | ----------- | ----------- |
@@ -40,9 +40,9 @@ Plateforme Viewer permet de :
 
 Le moteur Unity dispose de ses propres outils pour exploiter des données issues d'API, notamment `UnityWebRequest` et `JsonUtility`.
 
-## Architecture
+## Architecture :
 
-### Flux de données
+### Flux de données :
 
 ```mermaid
 flowchart LR
@@ -55,11 +55,11 @@ flowchart LR
 1. Les données sont **récupérées** avec `UnityWebRequest`.
 2. Elles sont ensuite **structurées** dans des objets sérialisables et des `ScriptableObject` Unity.
 
-### Modularité
+### Modularité :
 
 Le projet est **modulaire** : chaque partie peut être remplacée avec un minimum de modifications, ce qui permet de réutiliser Plateforme Viewer pour un **autre bâtiment** ou un **autre jeu de données**.
 
-## Installation
+## Installation :
 
 1. Cloner le dépôt
 git clone https://github.com/eltigani-abdallah/plateforme-viewer.git
@@ -67,11 +67,11 @@ git clone https://github.com/eltigani-abdallah/plateforme-viewer.git
 3. Configurer l'URL de l'API des données.
 4. Ouvrir la scène principale et lancer le mode **Play**.
 
-## Difficultés rencontrées
+## Difficultés rencontrées :
 
 - **Échelles incohérentes** : _détails et solution retenue à compléter_.
 
-## L'équipe
+## Courte description de notre projet :
 
 | Membre | Rôle |
 | ------ | ---- |
@@ -81,7 +81,7 @@ git clone https://github.com/eltigani-abdallah/plateforme-viewer.git
 
 Le suivi du projet est assuré via **GitHub Projects**.
 
-## Contact
+## Contact :
 
 Projet réalisé à **La Plateforme**
 
