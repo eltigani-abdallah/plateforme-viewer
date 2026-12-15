@@ -80,7 +80,6 @@ git clone https://github.com/eltigani-abdallah/plateforme-viewer.git
 | **Laurent CASSAR** | Readme |
 
 Le suivi du projet est assuré via **GitHub Projects**.
-<<<<<<< HEAD
 
 ## Contact :
 
@@ -89,5 +88,3 @@ Projet réalisé à **La Plateforme**
 - 📧 contact@laplateforme.io
 - 📍 155 Rue Peyssonnel, 13002 Marseille
 - 📞 04 84 89 43 69
-=======
->>>>>>> 3470e8366791a3de508ac0a479b3cdd0cbec5103
