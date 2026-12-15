@@ -15,7 +15,6 @@
 - [Démo](#démo)
 - [Difficultés rencontrées](#difficultés-rencontrées)
 - [L'équipe](#léquipe)
-- [Contact](#contact)
 
 ## À propos
 
@@ -69,7 +68,8 @@ git clone https://github.com/eltigani-abdallah/plateforme-viewer.git
 
 ## Difficultés rencontrées
 
-- **Échelles incohérentes** : _détails et solution retenue à compléter_.
+
+- **Échelles incohérentes** : Utilisation d'une modele à taille humain pour mesurer les echelles correctes.
 
 ## L'équipe
 
